@@ -69,9 +69,10 @@ a list, e.g. `-DVRHTGS_CUDA_ARCHITECTURES="61-real;75-real;86-real;89-real;120-r
 
 The easiest way to use the viewer is to download the binary distribution.
 
-Download the distribution from the Releases page \[Coming Soon] <!-- TODO: Add Link -->,
-unzip the file and rename the directory to "install".
-You can also grab a sample model from there, or train your own using [VRHTGS](https://github.com/nerficg-project/VRHTGS).
+Download the distribution from the [Releases](https://github.com/nerficg-project/VRHTGS-SIBR/releases/tag/v1.0) page,
+unzip the file and rename the directory to "install". If you want to skip training your own VRHTGS models, you can also
+grab some [sample models](https://github.com/nerficg-project/VRHTGS/releases/tag/v1.0) or train your own using the 
+main [VRHTGS](https://github.com/nerficg-project/VRHTGS) repository.
 
 ### Requirements
 
@@ -90,7 +91,7 @@ installation directory.
 
 1. Clone the repository with its submodules (the two CUDA rasterizer backends):
    ```sh
-   git clone --recursive https://github.com/nerficg-project/FoveatedSIBR.git
+   git clone --recursive https://github.com/nerficg-project/VRHTGS-SIBR.git
    # or, in an existing clone:
    git submodule update --init
    ```
